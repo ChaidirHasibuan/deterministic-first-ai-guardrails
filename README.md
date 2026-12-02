@@ -1,10 +1,12 @@
 # Hybrid Neuro-Symbolic Decision & Behavioral Architecture
 
-**Author:** Muhammad Chaidir Hasibuan
-**Background:** Master of Computer Science (Internetworking Technology), Universiti Teknikal Malaysia Melaka (UTeM) · 13+ years at Bank Rakyat Indonesia (2012–2026), including retail payments and the BRImo super-app program
-**Current:** Founder, [Serendipity AI Ventures](https://serendipity.orderhero.id) (Indonesia)
-**Research interest:** Hybrid neuro-symbolic AI · hallucination mitigation · trustworthy decision support · longitudinal human-AI interaction · fraud detection in digital payments
+**Author:** Muhammad Chaidir Hasibuan, S.Kom., M.Cs.  
+**Role:** Domain Expert & Solution Designer (AI-Assisted Systems)  
+**Background:** M.Cs. in Internetworking Technology (UTeM Malaysia) · 13+ years at Bank Rakyat Indonesia (2012–2026) across retail payments, e-channel infrastructure, and the BRImo super-app program  
+**Current:** Founder, [Serendipity AI Ventures](https://serendipity.orderhero.id) (Indonesia)  
+**Research Focus (Prospective PhD — MBZUAI):** Hybrid neuro-symbolic guardrails · hallucination & rule-violation mitigation · trustworthy decision support · digital payment fraud & anomaly detection
 
+> *Note on scope:* I approach AI systems from domain design, deterministic constraints, and human-AI workflows rather than low-level software engineering, pairing domain rules with AI-assisted implementation and ongoing technical learning.
 ---
 
 ## 1. Why this repository exists
