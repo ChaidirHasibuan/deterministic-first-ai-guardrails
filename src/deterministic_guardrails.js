@@ -6,7 +6,7 @@
 
 /**
  * 1. Racik Jasa: Deterministic Pricing & Capacity Bound Solver
- * Prevents LLM numerical hallucination by locking financial bounds prior to prompt injection.
+ * Keeps the language model away from numbers: every bound is computed here before the prompt is built.
  */
 export function computeDeterministicPricingBounds({
   monthlyBaselineIncome,
