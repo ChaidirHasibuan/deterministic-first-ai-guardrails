@@ -1,7 +1,7 @@
 # Deterministic-First AI Products: Notes from Two Small Systems
 
 **Author:** Muhammad Chaidir Hasibuan, M.Cs.  
-**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (BRImo, MyQR), change management and branch leadership  
+**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (BRImo, MyQR), change management, culture transformation and branch leadership.
 **Current:** Founder, [Serendipity AI Ventures](https://serendipity.orderhero.id) (Indonesia)  
 **Interests:** how banks adopt digital and AI tools · organisational culture and decision rights in digital transformation · mobile banking adoption and sustained use · rule-first, explainable AI in high-stakes decisions
 
