@@ -1,9 +1,9 @@
 # Deterministic-First AI Products: Notes from Two Small Systems
 
 **Author:** Muhammad Chaidir Hasibuan, M.Cs.  
-**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (BRImo, QRIS), change management and branch leadership  
+**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (BRImo, MyQR), change management and branch leadership  
 **Current:** Founder, [Serendipity AI Ventures](https://serendipity.orderhero.id) (Indonesia)  
-**Interests:** trustworthy AI in high-stakes decisions · rule-based guardrails for language models · how far a system can trust what users report about themselves · explainable risk and fraud detection in digital payments
+**Interests:** how banks adopt digital and AI tools · organisational culture and decision rights in digital transformation · mobile banking adoption and sustained use · rule-first, explainable AI in high-stakes decisions
 
 > **Honest scope:** I am a domain expert and product designer, not a software engineer. I design the rules, states and edge cases; the code was written with AI coding tools (Claude, Replit) and tested by me. I am currently strengthening my programming and research foundations.
 
@@ -74,11 +74,13 @@ The habit loop is a finite state machine (a fixed set of states and rules for mo
 
 ## 6. Questions I want to study next
 
-1. **Trusting self-reported behaviour.** Subuh Kamu depends on users telling the truth about their own habit. How can a system check, nudge or weigh self-reports without punishing honest users?
-2. **Catching payment fraud before the money moves.** In digital payments (e.g. QRIS and mobile banking), hard rules catch known patterns while learned models flag unusual behaviour. How can the two work together in real time, with every decision explainable?
+These come from my years running mobile banking adoption and culture programmes at BRI, not only from the two small systems above.
 
-I hope to explore these questions in doctoral research, starting with public datasets and benchmarks.
+1. **From activation to habit.** Banks often reward the first login or first transaction. Why do many incentive-activated mobile banking users stay dormant, and how should a bank reward sustained use instead of one-time activation?
+2. **Who decides when a system says no.** Fast fraud models are technically cheap, yet banks often act after the money has moved. Which organisational factors (fear of holding honest customers, cost, unclear accountability) decide where detection sits, and how can design make that trade-off explicit?
+3. **Trusting self-reports.** How can a habit system check or nudge what users report about themselves without punishing honest users? (Subuh Kamu is my test case.)
 
+I hope to explore these in doctoral research in Information Systems, starting with public data, a design-science artefact and interviews with practitioners.
 ## Repository contents
 
 - `src/deterministic_guardrails.js` — two small reference functions: pricing limits (Pattern A) and the habit state machine (Pattern B)
