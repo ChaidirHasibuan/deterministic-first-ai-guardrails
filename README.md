@@ -81,6 +81,9 @@ These come from my years running mobile banking adoption and culture programmes 
 3. **Trusting self-reports.** How can a habit system check or nudge what users report about themselves without punishing honest users? (Subuh Kamu is my test case.)
 
 I hope to explore these in doctoral research in Information Systems, starting with public data, a design-science artefact and interviews with practitioners.
+
+**Research in progress:** a joint systematic literature review on techniques to reduce latency in payment fraud detection (screening stage).
+
 ## Repository contents
 
 - `src/deterministic_guardrails.js` — two small reference functions: pricing limits (Pattern A) and the habit state machine (Pattern B)
