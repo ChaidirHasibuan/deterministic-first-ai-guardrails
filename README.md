@@ -1,15 +1,15 @@
 # Deterministic-First AI Products: Notes from Two Small Systems
 
 **Author:** Muhammad Chaidir Hasibuan, M.Cs.  
-**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (BRImo, MyQR), change management, culture transformation and branch leadership.
+**Background:** M.Cs. (Internetworking Technology), Universiti Teknikal Malaysia Melaka — thesis: a network Intrusion Detection System built on Snort (rule-based) · 12+ years at Bank Rakyat Indonesia (Aug 2013 – Mar 2026) across EDC/e-channel, retail payments (MyQR, then marketing and adoption of the BRImo mobile banking app), change management, culture transformation and branch leadership.  
 **Current:** Founder, [Serendipity AI Ventures](https://serendipity.orderhero.id) (Indonesia)  
-**Interests:** how banks adopt digital and AI tools · organisational culture and decision rights in digital transformation · mobile banking adoption and sustained use · rule-first, explainable AI in high-stakes decisions
+**Interests:** payment fraud detection (latency and leakage-free evaluation) · rule-first, explainable AI in high-stakes decisions · mobile banking adoption and sustained use · organisational culture and decision rights in digital transformation
 
-> **Honest scope:** I am a domain expert and product designer, not a software engineer. I design the rules, states and edge cases; the code was written with AI coding tools (Claude, Replit) and tested by me. I am currently strengthening my programming and research foundations.
+> **Honest scope:** I am a domain expert and product designer, not a software engineer. I design the rules, states and edge cases; the code was written with AI coding tools (Claude, Replit) and tested by me. I am currently learning Python and strengthening my research foundations.
 
 ## 1. Why this repository exists
 
-I spent nearly 13 years inside a bank, where a wrong number is never "close enough". When I started building small AI products, I ran into a familiar problem: language models write fluently, but they are not reliable with numbers, rules and time.
+I spent more than 12 years inside a bank, where a wrong number is never "close enough". When I started building small AI products, I ran into a familiar problem: language models write fluently, but they are not reliable with numbers, rules and time.
 
 Two problems kept showing up:
 1. **Made-up numbers.** Asked to price a service or estimate workload, a language model will confidently produce figures that break basic financial or capacity rules.
@@ -74,13 +74,14 @@ The habit loop is a finite state machine (a fixed set of states and rules for mo
 
 ## 6. Questions I want to study next
 
-These come from my years running mobile banking adoption and culture programmes at BRI, not only from the two small systems above.
+These come from my master's thesis on intrusion detection, my years working on mobile banking adoption and culture programmes at BRI, and the two small systems above.
 
 1. **From activation to habit.** Banks often reward the first login or first transaction. Why do many incentive-activated mobile banking users stay dormant, and how should a bank reward sustained use instead of one-time activation?
-2. **Who decides when a system says no.** Fast fraud models are technically cheap, yet banks often act after the money has moved. Which organisational factors (fear of holding honest customers, cost, unclear accountability) decide where detection sits, and how can design make that trade-off explicit?
-3. **Trusting self-reports.** How can a habit system check or nudge what users report about themselves without punishing honest users? (Subuh Kamu is my test case.)
+2. **Who decides when a system says no.** Even when a fraud model is fast, a bank may still act after the money has moved. Which organisational factors (fear of holding honest customers, cost, unclear accountability) decide where detection sits, and how can design make that trade-off explicit?
+3. **Fast enough, and fairly tested.** Which techniques reduce latency in payment fraud detection, and does detection performance hold up when the evaluation is free of data leakage?
+4. **Trusting self-reports.** How can a habit system check or nudge what users report about themselves without punishing honest users? (Subuh Kamu is my test case.)
 
-I hope to explore these in doctoral research in Information Systems, starting with public data, a design-science artefact and interviews with practitioners.
+I hope to explore these in doctoral research, starting with public data, a design-science artefact and interviews with practitioners.
 
 **Research in progress:** a joint systematic literature review on techniques to reduce latency in payment fraud detection (screening stage).
 
