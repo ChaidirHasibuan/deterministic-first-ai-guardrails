@@ -83,7 +83,7 @@ These come from my master's thesis on intrusion detection, my years working on m
 
 I hope to explore these in doctoral research, starting with public data, a design-science artefact and interviews with practitioners.
 
-**Research in progress:** a joint systematic literature review on techniques to reduce latency in payment fraud detection (screening stage).
+**Research in progress:** a joint systematic literature review on techniques to reduce latency in payment fraud detection, with Dr. Mohd Faizal Abdollah, Universiti Teknikal Malaysia Melaka (UTeM). Currently at the screening stage.
 
 ## Repository contents
 
